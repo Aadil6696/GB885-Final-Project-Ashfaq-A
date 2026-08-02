@@ -1,2 +1,66 @@
-# GB885-Final-Project-Ashfaq-A
-Working as sales analyst for sports and footwear brand RUSH, analyze the data to address business questions raised by the VP of Sales
+# RUSH Sales Analysis, 2020 to 2021
+
+Analysis of two years of US sales data for RUSH, a global sportswear and footwear brand. The notebook cleans and combines three raw data files, answers four business questions.
+
+## Business questions
+
+1. Which product had the highest dollar sales in 2021?
+2. Which state had the highest 2021 dollar sales of women's products?
+3. Which state had the highest 2021 dollar sales of men's products?
+4. Which retailer purchased the most units in 2021, and in 2020?
+
+## Key findings
+
+| Question | Answer | Value |
+| --- | --- | --- |
+| Top product, 2021 | Men's Street Footwear | $22.7M |
+| Top state, women's products, 2021 | Maine | $2.18M |
+| Top state, men's products, 2021 | Delaware | $2.33M |
+| Top retailer by units, 2021 | Foot Locker | 1.10M units |
+| Top retailer by units, 2020 | Amazon | 0.32M units |
+
+Dollar sales are calculated as price per unit multiplied by units sold, since the source data has no revenue column.
+
+## Data
+
+Three files loaded directly from this repository so the notebook runs without any uploads.
+
+| File | Rows | Contents |
+| --- | --- | --- |
+| TABLE_SALES_885.csv | 9,648 | One row per order, with date, price, units, margin, and sales method |
+| TABLE_RETAILER_885.csv | 110 | Retailer and location for each store, one row per retailer and location |
+| TABLE_PRODUCTS_885.csv | 6 | Product names across men's and women's footwear and apparel |
+
+Field definitions are in `RUSH_Data_Dictionary.pdf`.
+
+## How to run
+
+1. Open `GB885_Final_Project_Ashfaq_A.ipynb` in Google Colab using the link at the top of the notebook, or download it and open it in Jupyter.
+2. Run all cells from top to bottom. The data loads from this repository over the internet, so no files need to be downloaded first.
+3. Imported pandas and numpy for EDA.
+
+## Data preparation notes
+
+The raw files contained several issues that had to be resolved before the numbers could be trusted. Each decision and its effect on the results is listed below.
+
+| What we found | What we did | Effect on results |
+| --- | --- | --- |
+| A small number of orders had unreadable or zero quantities | Excluded them as non transactions | 6 of 9,648 orders removed, under 0.1% of sales |
+| One order referenced a store that does not exist in the store list | Excluded it | 1 order removed |
+| Three orders had a missing or placeholder price | Filled with the typical price for that same store, product, and sales channel | Values in line with comparable orders, no material change to totals |
+| Four store records appeared twice with conflicting details | Kept one copy of each and tested both versions | Every answer above holds under either version |
+| One sales Method name was misspelled in 20 orders | Standardized the spelling | Corrects channel totals, no change to overall sales |
+
+In total 7 of 9,648 orders were excluded, leaving 9,641 orders.
+
+## Repository contents
+
+| File | Purpose |
+| --- | --- |
+| `RUSH_Sales_Analysis.ipynb` | Full analysis, from data loading through findings |
+| `TABLE_SALES_885.csv` | Sales table with orders |
+| `TABLE_RETAILER_885.csv` | Retailer and location for each store |
+| `TABLE_PRODUCTS_885.csv` | Product names|
+| `RUSH_Data_Dictionary.pdf` | Field definitions for each table |
+| `README.md` | This overview |
+| `.gitignore` | Standard Python and notebook exclusions |
