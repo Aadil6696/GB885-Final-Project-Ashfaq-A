@@ -17,9 +17,10 @@ Analysis of two years of US sales data for RUSH, a global sportswear and footwea
 | Top state, women's products, 2021 | Maine | $2.18M |
 | Top state, men's products, 2021 | Delaware | $2.33M |
 | Top retailer by units, 2021 | Foot Locker | 1.10M units |
-| Top retailer by units, 2020 | Amazon | 0.32M units |
+| Top retailer by units, 2020 | Amazon | 318K units |
 
 Dollar sales are calculated as price per unit multiplied by units sold, since the source data has no revenue column.
+Each question is answered in its own section with a supporting chart.
 
 ## Data
 
@@ -37,7 +38,7 @@ Field definitions are in `RUSH_Data_Dictionary.pdf`.
 
 1. Open `GB885_Final_Project_Ashfaq_A.ipynb` in Google Colab using the link at the top of the notebook, or download it and open it in Jupyter.
 2. Run all cells from top to bottom. The data loads from this repository over the internet, so no files need to be downloaded first.
-3. Imported pandas and numpy for EDA.
+3. Requirements: pandas, numpy, matplotlib, and seaborn. All are preinstalled in Colab.
 
 ## Data preparation notes
 
@@ -57,7 +58,7 @@ In total 7 of 9,648 orders were excluded, leaving 9,641 orders.
 
 | File | Purpose |
 | --- | --- |
-| `RUSH_Sales_Analysis.ipynb` | Full analysis, from data loading through findings |
+| `GB885_Final_Project_Ashfaq_A.ipynb` | Full analysis, from data loading through findings |
 | `TABLE_SALES_885.csv` | Sales table with orders |
 | `TABLE_RETAILER_885.csv` | Retailer and location for each store |
 | `TABLE_PRODUCTS_885.csv` | Product names|
