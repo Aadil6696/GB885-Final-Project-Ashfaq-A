@@ -58,7 +58,7 @@ In total 7 of 9,648 orders were excluded, leaving 9,641 orders.
 
 | File | Purpose |
 | --- | --- |
-| `GB885_Final_Project_Ashfaq_A.ipynb.` | Full analysis, from data loading through findings |
+| `GB885_Final_Project_Ashfaq_A.ipynb` | Full analysis, from data loading through findings |
 | `TABLE_SALES_885.csv` | Sales table with orders |
 | `TABLE_RETAILER_885.csv` | Retailer and location for each store |
 | `TABLE_PRODUCTS_885.csv` | Product names|
