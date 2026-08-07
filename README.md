@@ -1,6 +1,6 @@
 # RUSH Sales Analysis, 2020 to 2021
 
-Analysis of two years of US sales data for RUSH, a global sportswear and footwear brand. The notebook cleans and combines three raw data files, answers four business questions.
+Analysis of two years of US sales data for RUSH, a global sportswear and footwear brand. The notebook cleans and combines three raw data files, answers four business questions, and looks at what drove the change between the two years.
 
 ## Business questions
 
@@ -21,6 +21,17 @@ Analysis of two years of US sales data for RUSH, a global sportswear and footwea
 
 Dollar sales are calculated as price per unit multiplied by units sold, since the source data has no revenue column.
 Each question is answered in its own section with a supporting chart.
+
+## Additional insights
+
+Sales grew from $24.2M in 2020 to $95.9M in 2021, but most of that came from new stores rather than existing ones selling more.
+
+* 81 of the 100 locations selling in 2021 were new that year, and they account for 83% of 2021 sales. The 19 locations selling in both years grew 1.26x.
+* 2021 peaked in July at $10.4M and December at $10.3M. 2020 covers only 25 locations, so it is too small a base to treat as a seasonal baseline.
+* Online grew from 19% of sales in 2020 to 42% in 2021 and became the largest channel, taking share from both in store and outlet.
+* Every region grew. The Northeast leads in dollars at $31.7M, the South grew fastest at seven times its 2020 base, and the Southeast grew slowest at under two times.
+
+Because the store footprint quadrupled between the two years, year over year comparisons reflect expansion as much as underlying performance.
 
 ## Data
 
